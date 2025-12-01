@@ -1,0 +1,384 @@
+[2025-11-23 03:26:41] mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in G:\BTVN\Project 1\app\Support\EmailService.php:50
+Trace: #0 [internal function]: {closure}(2, 'mail(): Failed ...', 'G:\\BTVN\\Project...', 50)
+#1 G:\BTVN\Project 1\app\Support\EmailService.php(50): mail('son.pt.2336@apt...', 'M\xC3\xA3 OTP x\xC3\xA1c nh...', '\r\n        <!DOC...', 'From: Fanimatio...')
+#2 G:\BTVN\Project 1\app\Support\EmailService.php(23): App\Support\EmailService->send('son.pt.2336@apt...', 'M\xC3\xA3 OTP x\xC3\xA1c nh...', '\r\n        <!DOC...')
+#3 G:\BTVN\Project 1\app\Support\OTPService.php(32): App\Support\EmailService->sendOTP('son.pt.2336@apt...', '872659')
+#4 G:\BTVN\Project 1\app\Controllers\AuthController.php(271): App\Support\OTPService->sendOTPByEmail('son.pt.2336@apt...', '872659')
+#5 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AuthController->requestPasswordReset(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#7 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#8 {main}
+
+[2025-11-23 03:44:59] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'current_time
+             FROM otp_verifications 
+             WHERE identi...' at line 1 in G:\BTVN\Project 1\app\Support\OTPService.php:74
+Trace: #0 G:\BTVN\Project 1\app\Support\OTPService.php(74): PDOStatement->execute(Array)
+#1 G:\BTVN\Project 1\app\Controllers\AuthController.php(462): App\Support\OTPService->verifyOTP('son.pt.2336@apt...', '912227', 'email')
+#2 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AuthController->verifyOTPPasswordReset(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#5 {main}
+
+[2025-11-23 03:57:34] require(G:\BTVN\Project 1\resources\views\admin\products/../admin/layout.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\admin\products\index.php:47
+Trace: #0 G:\BTVN\Project 1\resources\views\admin\products\index.php(47): {closure}(2, 'require(G:\\BTVN...', 'G:\\BTVN\\Project...', 47)
+#1 G:\BTVN\Project 1\resources\views\admin\products\index.php(47): require()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\AdminController.php(60): App\Support\Response::view('admin/products/...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->productsIndex(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 03:57:37] require(G:\BTVN\Project 1\resources\views\admin\users/../admin/layout.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\admin\users\index.php:51
+Trace: #0 G:\BTVN\Project 1\resources\views\admin\users\index.php(51): {closure}(2, 'require(G:\\BTVN...', 'G:\\BTVN\\Project...', 51)
+#1 G:\BTVN\Project 1\resources\views\admin\users\index.php(51): require()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\AdminController.php(124): App\Support\Response::view('admin/users/ind...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->usersIndex(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 03:57:39] require(G:\BTVN\Project 1\resources\views\admin\gallery/../admin/layout.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\admin\gallery\index.php:51
+Trace: #0 G:\BTVN\Project 1\resources\views\admin\gallery\index.php(51): {closure}(2, 'require(G:\\BTVN...', 'G:\\BTVN\\Project...', 51)
+#1 G:\BTVN\Project 1\resources\views\admin\gallery\index.php(51): require()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\AdminController.php(191): App\Support\Response::view('admin/gallery/i...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->galleryIndex(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 04:10:22] Too few arguments to function App\Models\UserRepository::__construct(), 0 passed in G:\BTVN\Project 1\app\Controllers\CustomerController.php on line 21 and exactly 1 expected in G:\BTVN\Project 1\app\Models\UserRepository.php:11
+Trace: #0 G:\BTVN\Project 1\app\Controllers\CustomerController.php(21): App\Models\UserRepository->__construct()
+#1 G:\BTVN\Project 1\app\Support\Application.php(190): App\Controllers\CustomerController->__construct()
+#2 G:\BTVN\Project 1\app\Support\Application.php(27): App\Support\Application->registerRoutes()
+#3 G:\BTVN\Project 1\public\index.php(9): App\Support\Application->__construct()
+#4 {main}
+
+[2025-11-23 04:12:57] Too few arguments to function App\Models\UserRepository::__construct(), 0 passed in G:\BTVN\Project 1\app\Controllers\CustomerController.php on line 21 and exactly 1 expected in G:\BTVN\Project 1\app\Models\UserRepository.php:11
+Trace: #0 G:\BTVN\Project 1\app\Controllers\CustomerController.php(21): App\Models\UserRepository->__construct()
+#1 G:\BTVN\Project 1\app\Support\Application.php(190): App\Controllers\CustomerController->__construct()
+#2 G:\BTVN\Project 1\app\Support\Application.php(27): App\Support\Application->registerRoutes()
+#3 G:\BTVN\Project 1\public\index.php(9): App\Support\Application->__construct()
+#4 {main}
+
+[2025-11-23 04:13:04] Too few arguments to function App\Models\UserRepository::__construct(), 0 passed in G:\BTVN\Project 1\app\Controllers\CustomerController.php on line 21 and exactly 1 expected in G:\BTVN\Project 1\app\Models\UserRepository.php:11
+Trace: #0 G:\BTVN\Project 1\app\Controllers\CustomerController.php(21): App\Models\UserRepository->__construct()
+#1 G:\BTVN\Project 1\app\Support\Application.php(190): App\Controllers\CustomerController->__construct()
+#2 G:\BTVN\Project 1\app\Support\Application.php(27): App\Support\Application->registerRoutes()
+#3 G:\BTVN\Project 1\public\index.php(9): App\Support\Application->__construct()
+#4 {main}
+
+[2025-11-23 04:13:20] Too few arguments to function App\Models\UserRepository::__construct(), 0 passed in G:\BTVN\Project 1\app\Controllers\CustomerController.php on line 21 and exactly 1 expected in G:\BTVN\Project 1\app\Models\UserRepository.php:11
+Trace: #0 G:\BTVN\Project 1\app\Controllers\CustomerController.php(21): App\Models\UserRepository->__construct()
+#1 G:\BTVN\Project 1\app\Support\Application.php(190): App\Controllers\CustomerController->__construct()
+#2 G:\BTVN\Project 1\app\Support\Application.php(27): App\Support\Application->registerRoutes()
+#3 G:\BTVN\Project 1\public\index.php(9): App\Support\Application->__construct()
+#4 {main}
+
+[2025-11-23 04:15:49] include(G:\BTVN\Project 1\resources\views\customer/../partials/header.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\customer\profile.php:211
+Trace: #0 G:\BTVN\Project 1\resources\views\customer\profile.php(211): {closure}(2, 'include(G:\\BTVN...', 'G:\\BTVN\\Project...', 211)
+#1 G:\BTVN\Project 1\resources\views\customer\profile.php(211): include()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\CustomerController.php(53): App\Support\Response::view('customer/profil...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\CustomerController->profile(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 04:58:47] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.sale_price' in 'field list' in G:\BTVN\Project 1\app\Models\CartRepository.php:42
+Trace: #0 G:\BTVN\Project 1\app\Models\CartRepository.php(42): PDOStatement->execute(Array)
+#1 G:\BTVN\Project 1\app\Controllers\CartController.php(119): App\Models\CartRepository->findByUserId(4)
+#2 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\CartController->checkout(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#5 {main}
+
+[2025-11-23 05:41:44] Undefined array key "id" in G:\BTVN\Project 1\app\Controllers\CartController.php:100
+Trace: #0 G:\BTVN\Project 1\app\Controllers\CartController.php(100): {closure}(2, 'Undefined array...', 'G:\\BTVN\\Project...', 100)
+#1 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\CartController->addToCart(Object(App\Support\Request))
+#2 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#4 {main}
+
+[2025-11-23 05:45:59] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.sale_price' in 'field list' in G:\BTVN\Project 1\app\Support\CartSessionService.php:134
+Trace: #0 G:\BTVN\Project 1\app\Support\CartSessionService.php(134): PDOStatement->execute(Array)
+#1 G:\BTVN\Project 1\app\Controllers\CartController.php(144): App\Support\CartSessionService::getCartWithProducts()
+#2 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\CartController->checkout(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#5 {main}
+
+[2025-11-23 07:48:12] require(G:\BTVN\Project 1\resources\views\admin\products/../admin/layout.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\admin\products\index.php:47
+Trace: #0 G:\BTVN\Project 1\resources\views\admin\products\index.php(47): {closure}(2, 'require(G:\\BTVN...', 'G:\\BTVN\\Project...', 47)
+#1 G:\BTVN\Project 1\resources\views\admin\products\index.php(47): require()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\AdminController.php(60): App\Support\Response::view('admin/products/...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->productsIndex(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 07:48:17] require(G:\BTVN\Project 1\resources\views\admin\products/../admin/layout.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\admin\products\index.php:47
+Trace: #0 G:\BTVN\Project 1\resources\views\admin\products\index.php(47): {closure}(2, 'require(G:\\BTVN...', 'G:\\BTVN\\Project...', 47)
+#1 G:\BTVN\Project 1\resources\views\admin\products\index.php(47): require()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\AdminController.php(60): App\Support\Response::view('admin/products/...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->productsIndex(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 07:54:30] require(G:\BTVN\Project 1\resources\views\admin\users/../admin/layout.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\admin\users\index.php:51
+Trace: #0 G:\BTVN\Project 1\resources\views\admin\users\index.php(51): {closure}(2, 'require(G:\\BTVN...', 'G:\\BTVN\\Project...', 51)
+#1 G:\BTVN\Project 1\resources\views\admin\users\index.php(51): require()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\AdminController.php(247): App\Support\Response::view('admin/users/ind...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->usersIndex(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 07:58:55] require(G:\BTVN\Project 1\resources\views\admin\gallery/../admin/layout.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\resources\views\admin\gallery\index.php:51
+Trace: #0 G:\BTVN\Project 1\resources\views\admin\gallery\index.php(51): {closure}(2, 'require(G:\\BTVN...', 'G:\\BTVN\\Project...', 51)
+#1 G:\BTVN\Project 1\resources\views\admin\gallery\index.php(51): require()
+#2 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\app\Controllers\AdminController.php(372): App\Support\Response::view('admin/gallery/i...', Array)
+#4 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->galleryIndex(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-23 08:12:56] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''50'' at line 8 in G:\BTVN\Project 1\app\Models\InventoryRepository.php:178
+Trace: #0 G:\BTVN\Project 1\app\Models\InventoryRepository.php(178): PDOStatement->execute(Array)
+#1 G:\BTVN\Project 1\app\Controllers\AdminController.php(663): App\Models\InventoryRepository->getTransactions(Array)
+#2 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->inventoryIndex(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#5 {main}
+
+[2025-11-23 08:13:18] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''50'' at line 8 in G:\BTVN\Project 1\app\Models\InventoryRepository.php:178
+Trace: #0 G:\BTVN\Project 1\app\Models\InventoryRepository.php(178): PDOStatement->execute(Array)
+#1 G:\BTVN\Project 1\app\Controllers\AdminController.php(663): App\Models\InventoryRepository->getTransactions(Array)
+#2 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->inventoryIndex(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#5 {main}
+
+[2025-11-23 08:46:43] Undefined array key "brand" in G:\BTVN\Project 1\app\Models\ProductRepository.php:198
+Trace: #0 G:\BTVN\Project 1\app\Models\ProductRepository.php(198): {closure}(2, 'Undefined array...', 'G:\\BTVN\\Project...', 198)
+#1 [internal function]: App\Models\ProductRepository->map(Array)
+#2 G:\BTVN\Project 1\app\Models\ProductRepository.php(76): array_map(Array, Array)
+#3 G:\BTVN\Project 1\app\Support\Application.php(270): App\Models\ProductRepository->all()
+#4 G:\BTVN\Project 1\app\Support\Application.php(39): App\Support\Application->renderHome()
+#5 G:\BTVN\Project 1\app\Support\Router.php(40): App\Support\Application->App\Support\{closure}(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#7 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#8 {main}
+
+[2025-11-24 08:58:39] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fanimation_db.about_us' doesn't exist in G:\BTVN\Project 1\app\Models\AboutRepository.php:24
+Trace: #0 G:\BTVN\Project 1\app\Models\AboutRepository.php(24): PDO->query('SELECT id, sect...')
+#1 G:\BTVN\Project 1\app\Controllers\AdminController.php(937): App\Models\AboutRepository->all()
+#2 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->aboutIndex(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#5 {main}
+
+[2025-11-24 09:23:45] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fanimation_db.faqs' doesn't exist in G:\BTVN\Project 1\app\Models\FaqRepository.php:24
+Trace: #0 G:\BTVN\Project 1\app\Models\FaqRepository.php(24): PDO->query('SELECT id, ques...')
+#1 G:\BTVN\Project 1\app\Controllers\AdminController.php(1031): App\Models\FaqRepository->all()
+#2 G:\BTVN\Project 1\app\Support\Router.php(38): App\Controllers\AdminController->faqIndex(Object(App\Support\Request))
+#3 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#5 {main}
+
+[2025-11-27 03:27:51] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fanimation_db.offers' doesn't exist in G:\BTVN\Project 1\app\Models\OfferRepository.php:24
+Trace: #0 G:\BTVN\Project 1\app\Models\OfferRepository.php(24): PDO->query('SELECT id, code...')
+#1 G:\BTVN\Project 1\app\Support\Application.php(304): App\Models\OfferRepository->all()
+#2 G:\BTVN\Project 1\app\Support\Application.php(39): App\Support\Application->renderHome()
+#3 G:\BTVN\Project 1\app\Support\Router.php(40): App\Support\Application->App\Support\{closure}(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#6 {main}
+
+[2025-11-27 03:30:56] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'fanimation_db.offers' doesn't exist in G:\BTVN\Project 1\app\Models\OfferRepository.php:24
+Trace: #0 G:\BTVN\Project 1\app\Models\OfferRepository.php(24): PDO->query('SELECT id, code...')
+#1 G:\BTVN\Project 1\app\Support\Application.php(280): App\Models\OfferRepository->all()
+#2 G:\BTVN\Project 1\app\Support\Application.php(39): App\Support\Application->renderHome()
+#3 G:\BTVN\Project 1\app\Support\Router.php(40): App\Support\Application->App\Support\{closure}(Object(App\Support\Request))
+#4 G:\BTVN\Project 1\app\Support\Application.php(33): App\Support\Router->dispatch(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#6 {main}
+
+[2025-11-27 03:36:33] Undefined variable $offers in G:\BTVN\Project 1\resources\views\home.php:466
+Trace: #0 G:\BTVN\Project 1\resources\views\home.php(466): {closure}(2, 'Undefined varia...', 'G:\\BTVN\\Project...', 466)
+#1 G:\BTVN\Project 1\app\Support\Response.php(20): require('G:\\BTVN\\Project...')
+#2 G:\BTVN\Project 1\app\Support\Application.php(283): App\Support\Response::view('home', Array)
+#3 G:\BTVN\Project 1\app\Support\Application.php(38): App\Support\Application->renderHome()
+#4 G:\BTVN\Project 1\app\Support\Router.php(40): App\Support\Application->App\Support\{closure}(Object(App\Support\Request))
+#5 G:\BTVN\Project 1\app\Support\Application.php(32): App\Support\Router->dispatch(Object(App\Support\Request))
+#6 G:\BTVN\Project 1\public\index.php(10): App\Support\Application->run()
+#7 {main}
+
+[2025-11-30 14:29:33] Class "App\Support\Auth" not found in G:\BTVN\Project 1\resources\views\partials\header.php:2
+Trace: #0 G:\BTVN\Project 1\resources\views\layout.php(11): include()
+#1 G:\BTVN\Project 1\includes\response.php(13): require('G:\\BTVN\\Project...')
+#2 G:\BTVN\Project 1\pages\home.php(15): response_view('layout', Array)
+#3 G:\BTVN\Project 1\public\index.php(156): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 14:57:46] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(186): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(7): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 14:57:46] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(186): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(7): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 14:57:48] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(186): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(7): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 14:57:48] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(186): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(7): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 14:57:51] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(186): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(7): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:06:39] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:06:39] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:29] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:29] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:35] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:35] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:41] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:41] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:57] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:08:57] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:09:00] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:09:00] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:09:01] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\reviews.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\reviews.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\reviews.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:09:01] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\reviews.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\reviews.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\reviews.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:09:04] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(202): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:17:42] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\cart.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\cart.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\cart.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(205): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
+[2025-11-30 15:17:42] require_once(G:\BTVN\Project 1\public\api/../includes/config.php): Failed to open stream: No such file or directory in G:\BTVN\Project 1\public\api\analytics.php:3
+Trace: #0 G:\BTVN\Project 1\public\api\analytics.php(3): {closure}(2, 'require_once(G:...', 'G:\\BTVN\\Project...', 3)
+#1 G:\BTVN\Project 1\public\api\analytics.php(3): require_once()
+#2 G:\BTVN\Project 1\public\index.php(205): require('G:\\BTVN\\Project...')
+#3 G:\BTVN\Project 1\public\router.php(9): require('G:\\BTVN\\Project...')
+#4 {main}
+
