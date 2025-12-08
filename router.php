@@ -1,15 +1,28 @@
 <?php
 /**
- * Router redirect - Chuyển hướng đến router.php trong thư mục public
- * File này cho phép server chạy từ thư mục gốc vẫn hoạt động đúng
+ * Router file ở thư mục gốc - redirect đến router.php trong thư mục public
+ * File này đảm bảo server có thể chạy từ thư mục gốc hoặc từ thư mục public
  */
 
-$publicRouter = __DIR__ . '/public/router.php';
+// Thử các đường dẫn có thể có
+$possiblePaths = [
+    // Nếu đang ở G:\BTVN\Project 1 (thư mục gốc workspace)
+    __DIR__ . DIRECTORY_SEPARATOR . 'Project 1' . DIRECTORY_SEPARATOR . 'public' . DIRECTORY_SEPARATOR . 'router.php',
+    // Nếu đang ở G:\BTVN\Project 1\Project 1 (thư mục project)
+    __DIR__ . DIRECTORY_SEPARATOR . 'public' . DIRECTORY_SEPARATOR . 'router.php',
+];
 
-if (file_exists($publicRouter)) {
-    require $publicRouter;
-} else {
+$found = false;
+foreach ($possiblePaths as $publicRouter) {
+    if (file_exists($publicRouter)) {
+        require_once $publicRouter;
+        $found = true;
+        break;
+    }
+}
+
+if (!$found) {
     http_response_code(500);
-    die('Error: Không tìm thấy public/router.php. Vui lòng đảm bảo bạn đang chạy server từ thư mục gốc của project.');
+    die('Error: Không tìm thấy router.php trong thư mục public. Vui lòng chạy server từ thư mục public hoặc sử dụng file start-server.bat');
 }
 
